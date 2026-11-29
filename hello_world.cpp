@@ -1,10 +1,16 @@
+// некоторые необходимые библиотеки
 #include <iostream>
 #include <string>
-using namespace std;
 
+// точка входа в программу
 int main() {
-    string name;
-    cin >> name;
-    cout << "Hello world from " << name << endl;
+
+    // запрос имени пользователя
+    std::string name;
+    std::cin >> name;
+
+    // вывод приветствия
+    std::cout << "Hello world from " << name << std::endl;
+
     return 0;
 }
