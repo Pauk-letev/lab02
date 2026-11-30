@@ -1,15 +1,15 @@
-// некоторые необходимые библиотеки
+// some useful libs
 #include <iostream>
 #include <string>
 
-// точка входа в программу
+// program entry point 
 int main() {
 
-    // запрос имени пользователя
+    // user name request
     std::string name;
     std::cin >> name;
 
-    // вывод приветствия
+    // greetings output
     std::cout << "Hello world from " << name << std::endl;
 
     return 0;
